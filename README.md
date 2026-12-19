@@ -2,7 +2,7 @@
 
 > Virtual Yatzy scoreboard
 
-Live at https://boatzy.onrender.com
+~~Live at https://boatzy.onrender.com~~
 
 ## How to use
 ### General
